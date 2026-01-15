@@ -2,11 +2,16 @@
 
 **Aspiring Cybersecurity Professional | Web Developer (9+ Years) | Lifelong Learner**
 
-Welcome to my GitHub. This space documents my transition from professional web design and development into **IT Support and Cybersecurity**, with a focus on building strong fundamentals, hands-on labs, and clear technical documentation.
+This GitHub documents my transition from professional web development into **IT Support and Cybersecurity**, with an emphasis on hands-on learning and clear technical documentation.
+
+*This profile highlights my current focus; detailed labs and notes live in individual repositories.*
 
 ---
 
-## 🔧 Professional Background
+<details>
+<summary><strong>🔧 Professional Background</strong></summary>
+
+<br>
 
 I bring **9 years of experience** as a web designer/developer and business owner, delivering websites and digital solutions for organizations ranging from startups to global corporations.
 
@@ -19,9 +24,14 @@ Through that work, I developed a strong foundation in:
 
 These skills translate directly into IT support and security-focused roles.
 
+</details>
+
 ---
 
-## 🎯 Current Focus
+<details>
+<summary><strong>🎯 Current Focus</strong></summary>
+
+<br>
 
 I am actively transitioning into **IT Support / Help Desk**, while building toward a future role as a **SOC Analyst (Tier 1)**.
 
@@ -32,9 +42,14 @@ My current learning emphasis includes:
 - Security fundamentals, threat awareness, and incident concepts
 - Clear documentation and structured problem-solving
 
+</details>
+
 ---
 
-## 📚 Certifications & Learning
+<details>
+<summary><strong>📚 Certifications & Learning</strong></summary>
+
+<br>
 
 **Completed**
 - Google IT Support – *Technical Support Fundamentals*
@@ -45,9 +60,14 @@ My current learning emphasis includes:
 **In Progress**
 - Google IT Support Professional Certificate
 
+</details>
+
 ---
 
-## 🤝 Let’s Connect
+<details>
+<summary><strong>🤝 Let’s Connect</strong></summary>
+
+<br>
 
 I’m always open to:
 - Entry-level IT opportunities
@@ -55,3 +75,5 @@ I’m always open to:
 - Constructive feedback on labs or documentation
 
 📫 *Contact information available upon request*
+
+</details>
